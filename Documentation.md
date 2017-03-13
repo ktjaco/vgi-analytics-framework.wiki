@@ -83,12 +83,12 @@ $ java -jar vgi-analytics-framework-0.1.jar -importer -s ../settings/settings_ba
 
 ### Quadtree
 ```
-$ java -jar vgi-analytics-framework-0.1.jar -quadtree -s ../settings/settings_batch.xml -o ../pbf/andorra.osh.pbf
+$ java -jar vgi-analytics-framework-0.1.jar -quadtree -s ../settings/settings_batch.xml
 ```
 
 ### Analysis
 ```
-$ java -jar vgi-analytics-framework-0.1.jar -analysis -s ../settings/settings_batch.xml -o ../pbf/andorra.osh.pbf
+$ java -jar vgi-analytics-framework-0.1.jar -analysis -s ../settings/settings_batch.xml 
 ```
 
 The output CSV files will be located in the ```/home/user/vgi-analytics-framework/results``` folder.
